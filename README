@@ -1,0 +1,28 @@
+# 🗨 Simple Go RPC Chatroom
+
+A simple command-line chatroom built using Go’s built-in *RPC (Remote Procedure Call)* system.  
+This demo shows how a client and server can communicate via RPC to send and fetch chat messages.
+
+---
+
+## 🎥 Demo Video
+
+🎬 *Watch the demo here:*  
+👉https://drive.google.com/file/d/1MO8kS1LYoeGSMVetIVLDfLO5dNr_2Hgr/view?usp=drive_link
+
+(Replace the above link with your actual video once available.)
+
+---
+
+## ⚙ Features
+
+- 🧠 RPC-based communication between client and server  
+- 💾 Server stores chat history in memory  
+- 🔄 Clients receive updated chat history after each message  
+- 🧍 Multiple clients can connect simultaneously  
+- 🛑 Graceful exit with exit or Ctrl + C  
+- ⚡ Handles server disconnects
+
+---
+
+## 🧩 Project Structure
